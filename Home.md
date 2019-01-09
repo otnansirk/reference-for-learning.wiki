@@ -12,3 +12,4 @@ Welcome to the reference-for-learning wiki!
 2. [load page while php is executing](https://stackoverflow.com/questions/17374535/load-page-while-php-is-executing)
 3. [install different php versions in ubuntu](https://www.tecmint.com/install-different-php-versions-in-ubuntu/)
 4. [switch between multiple php version on ubuntu](https://tecadmin.net/switch-between-multiple-php-version-on-ubuntu/)
+5. [php localhost is currently unable to handle this request http error 500](https://askubuntu.com/questions/881290/php-localhost-is-currently-unable-to-handle-this-request-http-error-500)
