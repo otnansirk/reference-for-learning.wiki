@@ -8,5 +8,6 @@ Welcome to the reference-for-learning wiki!
 2. [regex inside array in mongodb](https://stackoverflow.com/questions/22909081/regex-inside-array-in-mongodb)
 
 ### PHP
-1. [Search array for multiple values](https://stackoverflow.com/questions/1212605/how-to-search-array-for-multiple-values-in-php)
+1. [Search array for multiple values](https://stackoverflow.com/questions/1212605/how-to-search-array-for-multiple-values-in-php).
+2. [load page while php is executing](https://stackoverflow.com/questions/17374535/load-page-while-php-is-executing)
 
