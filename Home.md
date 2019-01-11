@@ -15,3 +15,4 @@ Welcome to the reference-for-learning wiki!
 5. [php localhost is currently unable to handle this request http error 500](https://askubuntu.com/questions/881290/php-localhost-is-currently-unable-to-handle-this-request-http-error-500)
 
 ### Multimedia
+1. [Photoshop portable](https://docs.google.com/uc?id=1ZD8HF-6Nq55RVUK3iWj3kB0sszHlrsv1)
