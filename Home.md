@@ -16,4 +16,4 @@ Welcome to the reference-for-learning wiki!
 
 ### Multimedia
 
-1. <a href="https://www.mediafire.com/file/vfy928nc97iw5u5/Adobe+Photoshop+CS6+Portable.rar" target="_blank">Photoshop portable</a>
+1. [Photoshop portable](https://mediafire.com/file/vfy928nc97iw5u5/Adobe+Photoshop+CS6+Portable.rar)
