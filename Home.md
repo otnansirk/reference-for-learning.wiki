@@ -15,4 +15,5 @@ Welcome to the reference-for-learning wiki!
 5. [php localhost is currently unable to handle this request http error 500](https://askubuntu.com/questions/881290/php-localhost-is-currently-unable-to-handle-this-request-http-error-500)
 
 ### Multimedia
-1. [Photoshop portable](www.mediafire.com/file/vfy928nc97iw5u5/Adobe+Photoshop+CS6+Portable.rar)
+
+1. <a href="www.mediafire.com/file/vfy928nc97iw5u5/Adobe+Photoshop+CS6+Portable.rar" target="_blank">Photoshop portable</a>
