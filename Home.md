@@ -15,6 +15,9 @@ Welcome to the reference-for-learning wiki!
 4. [switch between multiple php version on ubuntu](https://tecadmin.net/switch-between-multiple-php-version-on-ubuntu/)
 5. [php localhost is currently unable to handle this request http error 500](https://askubuntu.com/questions/881290/php-localhost-is-currently-unable-to-handle-this-request-http-error-500)
 
+### Git
+1. [discard unstaged changes in git](https://stackoverflow.com/questions/52704/how-do-i-discard-unstaged-changes-in-git)
+
 ### JS
 1. [clockpicker](https://weareoutman.github.io/clockpicker/)
 2. [how to restrict minute selection in clockpicker js](https://stackoverflow.com/questions/50945292/how-to-restrict-minute-selection-in-clockpicker-js)
