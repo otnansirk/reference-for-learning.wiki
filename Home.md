@@ -22,5 +22,8 @@ Welcome to the reference-for-learning wiki!
 1. [clockpicker](https://weareoutman.github.io/clockpicker/)
 2. [how to restrict minute selection in clockpicker js](https://stackoverflow.com/questions/50945292/how-to-restrict-minute-selection-in-clockpicker-js)
 
+### laravel
+1.[how to paginate a has many relationship that is ordered](https://stackoverflow.com/questions/33507581/how-to-paginate-a-has-many-relationship-that-is-ordered)
+
 ### Multimedia
 1. [Photoshop portable](https://mediafire.com/file/vfy928nc97iw5u5/Adobe+Photoshop+CS6+Portable.rar)
