@@ -27,3 +27,6 @@ Welcome to the reference-for-learning wiki!
 
 ### Multimedia
 1. [Photoshop portable](https://mediafire.com/file/vfy928nc97iw5u5/Adobe+Photoshop+CS6+Portable.rar)
+
+### Knowledge
+1. [Statistical Machine Translation](http://www.statmt.org/)
