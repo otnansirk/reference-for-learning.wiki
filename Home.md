@@ -23,13 +23,13 @@ Welcome to the reference-for-learning wiki!
 2. [how to restrict minute selection in clockpicker js](https://stackoverflow.com/questions/50945292/how-to-restrict-minute-selection-in-clockpicker-js)
 
 ### laravel
-1.[how to paginate a has many relationship that is ordered](https://stackoverflow.com/questions/33507581/how-to-paginate-a-has-many-relationship-that-is-ordered)
+1. [how to paginate a has many relationship that is ordered](https://stackoverflow.com/questions/33507581/how-to-paginate-a-has-many-relationship-that-is-ordered)
 
 ### Multimedia
 1. [Photoshop portable](https://mediafire.com/file/vfy928nc97iw5u5/Adobe+Photoshop+CS6+Portable.rar)
 
-### Knowledge
-1. [Statistical Machine Translation](http://www.statmt.org/)
-
 ### Facebook
 1. [auto post on facebook with php](https://www.pontikis.net/blog/auto_post_on_facebook_with_php)
+
+### Knowledge
+1. [Statistical Machine Translation](http://www.statmt.org/)
