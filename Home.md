@@ -30,3 +30,6 @@ Welcome to the reference-for-learning wiki!
 
 ### Knowledge
 1. [Statistical Machine Translation](http://www.statmt.org/)
+
+### Facebook
+1. [auto post on facebook with php](https://www.pontikis.net/blog/auto_post_on_facebook_with_php)
