@@ -35,6 +35,9 @@ Welcome to the reference-for-learning wiki!
 ### Facebook
 1. [auto post on facebook with php](https://www.pontikis.net/blog/auto_post_on_facebook_with_php)
 
+### React Native
+1. [video course](https://www.youtube.com/watch?v=EMoXvr0Q9LE&list=PLYxzS__5yYQlHANFLwcsSzt3elIbYTG1h)
+
 ### Knowledge
 1. [Statistical Machine Translation](http://www.statmt.org/)
 2. [Convert media free, fast and online](https://www.online-convert.com)
