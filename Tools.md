@@ -1,1 +1,7 @@
-Tools
+
+### Tools
+1. [Static code analystic with sonarQube](https://www.sonarqube.org/)
+2. [codesaya.com](https://codesaya.com/)
+3. [hackerrank.com](https://www.hackerrank.com/)
+4. [upload image for share](https://imgbb.com/)
+5. [string convert to hash](https://hash.online-convert.com/blowfish-generator)
