@@ -1,0 +1,3 @@
+
+### Git
+1. [discard unstaged changes in git](https://stackoverflow.com/questions/52704/how-do-i-discard-unstaged-changes-in-git)
