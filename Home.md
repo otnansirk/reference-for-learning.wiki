@@ -31,6 +31,7 @@ Welcome to the reference-for-learning wiki!
 
 ### Multimedia
 1. [Photoshop portable](https://mediafire.com/file/vfy928nc97iw5u5/Adobe+Photoshop+CS6+Portable.rar)
+2. [background HD - patterns](https://www.toptal.com/designers/subtlepatterns/)
 
 ### Facebook
 1. [auto post on facebook with php](https://www.pontikis.net/blog/auto_post_on_facebook_with_php)
