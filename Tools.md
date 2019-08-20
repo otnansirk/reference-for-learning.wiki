@@ -7,3 +7,4 @@
 5. [string convert to hash](https://hash.online-convert.com/blowfish-generator)
 6. [Create beautiful images of code](https://carbon.now.sh)
 7. [Responsive image generator](https://www.responsivebreakpoints.com/)
+8. [Learn to type 10 fingers](https://www.typingstudy.com)
