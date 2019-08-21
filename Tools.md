@@ -8,4 +8,5 @@
 6. [Create beautiful images of code](https://carbon.now.sh)
 7. [Responsive image generator](https://www.responsivebreakpoints.com/)
 8. [Learn to type 10 fingers](https://www.typingstudy.com)
-9. [Remove background image online](https://clippingmagic.com/)
+9. [Remove background image online (PREMIUM)](https://clippingmagic.com/)
+10. [Remove background image online (FREE)](https://burner.bonanza.com)
