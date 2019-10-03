@@ -4,3 +4,4 @@
 2. [Background HD - patterns](https://www.toptal.com/designers/subtlepatterns/)
 3. [Source of freely usable images](https://unsplash.com/)
 4. [Download Corel Draw (2019-64bit)](https://download.ipeenk.com/coreldraw-2019-full-version.html#tabs_desc_15693_2)
+5. [Download Adobe Premier 20](https://docs.google.com/uc?id=1e7V73EjxIws-YWTbKQ-tKHdeL9dGoi-7)
