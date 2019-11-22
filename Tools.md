@@ -14,3 +14,4 @@
 12. [Designing conversation interface - chatbox](https://app.botsociety.io)
 13. [Gradient CSS Tools](https://uigradients.com/#IbizaSunset)
 14. [Screen Mirror](http://www.screenmirrorapp.com/)
+15. [HASH Generator](https://bcrypt-generator.com/)
