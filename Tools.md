@@ -15,3 +15,5 @@
 13. [Gradient CSS Tools](https://uigradients.com/#IbizaSunset)
 14. [Screen Mirror](http://www.screenmirrorapp.com/)
 15. [HASH Generator](https://bcrypt-generator.com/)
+16. [Destop App Generator](https://appmaker.xyz/)
+17. [Mobile App Generator](https://appsgeyser.com/)
