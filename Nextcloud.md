@@ -1,0 +1,1 @@
+1. [Install on ubuntu server 18.04](https://www.techrepublic.com/article/how-to-install-nextcloud-15-on-ubuntu-server-18-04/)
