@@ -6,3 +6,4 @@
 4. [Download Corel Draw (2019-64bit)](https://download.ipeenk.com/coreldraw-2019-full-version.html#tabs_desc_15693_2)
 5. [Download Adobe Premier 20](https://docs.google.com/uc?id=1e7V73EjxIws-YWTbKQ-tKHdeL9dGoi-7)
 6. [Download Adobe Media Converter](https://drive.google.com/uc?id=1iNoAZ56tUFUxjL7TfRpUwX3JWbbEogZ9&export=download)
+7. [Adobe XD Alternatif with (FIGMA)](https://www.figma.com/)
