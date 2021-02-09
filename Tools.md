@@ -20,3 +20,4 @@
 18. [Alternative Photoshop Online](https://www.photopea.com/)
 19. [Intro and animation video panzoid](https://panzoid.com/)
 20. [Json to String with line break](https://tools.knowledgewalls.com/jsontostring)
+21. [Squence Diagram](https://sequencediagram.org/)
