@@ -5,4 +5,4 @@
 5. [Pola striping motorbike](https://drive.google.com/file/d/14mNW4HoufVYL_U-HZpiuumtsrb5cRcJG/view)
 6. [Source API Alquran](https://equran.id)
 7. [Source API Alquran 2](https://quran.api-docs.io/)
-8. [Source API Alquran 3](http://api.alquran.cloud/)
+8. [Source API Alquran 3](https://alquran.cloud/api)
