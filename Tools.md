@@ -24,3 +24,5 @@
 22. [CSV Online Editor](https://www.editcsvonline.com/)
 23. [Desain responsive email online drag & drop](https://beefree.io/)
 24. [DB Diagram](https://dbdiagram.io/d)
+25. [Graphql Apollo Sandbox](https://studio.apollographql.com/)
+26. [Graphql playground - countries data](https://countries.trevorblades.com/)
