@@ -26,3 +26,4 @@
 24. [DB Diagram](https://dbdiagram.io/d)
 25. [Graphql Apollo Sandbox](https://studio.apollographql.com/)
 26. [Graphql playground - countries data](https://countries.trevorblades.com/)
+27. [Phone Checker](https://lookups.melissa.com/home/phonecheck)
